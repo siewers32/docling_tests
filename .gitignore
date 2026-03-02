@@ -12,3 +12,8 @@ wheels/
 # passwords, API keys, and other secrets
 .env
 config.toml
+
+# testfiles
+pdf/
+scratch/
+markdown/
